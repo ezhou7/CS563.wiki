@@ -1,5 +1,5 @@
-CS563 Midterm Project
-##Document link
+# CS563 Midterm Project
+## Document link
 1. Report [link](https://docs.google.com/document/d/1ZtScmFNUvBBomnP_c8AiBos9GctIl-0LbWgf08AYwF0/edit?ts=59e67a39)
 2. PPT [link](https://docs.google.com/presentation/d/14-EBP71p1GL7SAfdto_FHCRozVgJ2QEOUo4ZA3iAxSA/edit?ts=59e67a72#slide=id.p)
 
@@ -7,15 +7,22 @@ CS563 Midterm Project
 1. CellProfiler [link](http://cellprofiler.org/releases/)
 ## Kalman Filter Youtube vidoe
 1.1D-1 [link](https://www.youtube.com/watch?v=FkCT_LV9Syk&t=11s)
+
 2.1D-2 [link](https://www.youtube.com/watch?v=NT7nYv9Ri2Y&t=49s)
+
 3.1D-3 [link](https://www.youtube.com/watch?v=rUgKnoiRoY0)
+
 4.2D-1 [link](https://www.youtube.com/watch?v=GBYW1j9lC1I&t=2s)
+
 5.2D-2 [link](https://www.youtube.com/watch?v=Jq8HcIar68Y&t=23s)
 
 ## Multiple Object Tracking Youtube vidoe
 1.[link](https://www.youtube.com/watch?v=Me0wbxEDO4I)
+
 2.[link](https://www.youtube.com/watch?v=lWXq12qCtkY)
+
 3.[link](https://www.youtube.com/watch?v=By_hER1JX-I)
+
 4.[link](https://www.youtube.com/watch?v=HQW4wtLBddk)
 
 
