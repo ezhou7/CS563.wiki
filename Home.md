@@ -20,7 +20,10 @@
 ## Particle Filter
 ### Youtube vidoe
 
-## Multiple Object Tracking Youtube vidoe
+## Multiple Object Tracking 
+1. [Hungarian algorithm](https://www.mathworks.com/matlabcentral/fileexchange/6543-functions-for-the-rectangular-assignment-problem?focused=3814412&tab=function)
+
+### Youtube vidoe
 1.[link](https://www.youtube.com/watch?v=Me0wbxEDO4I)
 
 2.[link](https://www.youtube.com/watch?v=lWXq12qCtkY)
@@ -28,5 +31,6 @@
 3.[link](https://www.youtube.com/watch?v=By_hER1JX-I)
 
 4.[link](https://www.youtube.com/watch?v=HQW4wtLBddk)
+
 
 
