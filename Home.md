@@ -4,7 +4,7 @@
 2. PPT [link](https://docs.google.com/presentation/d/14-EBP71p1GL7SAfdto_FHCRozVgJ2QEOUo4ZA3iAxSA/edit?ts=59e67a72#slide=id.p)
 
 ## Prepossessing
-1. CellProfiler [link](http://cellprofiler.org/releases/)
+1. CellProfiler [link](http://cellprofiler.org/releases/) It has to go with MacOS 10.13. 
 ## Kalman Filter Youtube vidoe
 1.1D-1 [link](https://www.youtube.com/watch?v=FkCT_LV9Syk&t=11s)
 
